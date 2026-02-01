@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512'>
+  <rect width='100%' height='100%' fill='#8b5a2b'/>
+  <g stroke='#5b3a1a' stroke-width='8' stroke-linecap='round'>
+    <path d='M20 20 L492 20 L492 492 L20 492 Z' fill='none'/>
+    <path d='M256 20 L256 492' />
+    <path d='M20 256 L492 256' />
+  </g>
+</svg>

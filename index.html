@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>跑酷小游戏（Three.js）</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="overlay">
+      <!-- 游戏中 UI（实时得分） -->
+      <div id="playingUI">
+        <div id="hud">
+          <div id="score">分数: 0</div>
+        </div>
+      </div>
+
+      <!-- 开始提示（ready 状态） -->
+      <div id="startPrompt">按 空格 键开始游戏</div>
+
+      <!-- 游戏结束 UI（gameOver 状态），默认完全隐藏（display:none） -->
+      <div id="gameOverUI" style="display:none;">
+        <h1>游戏结束</h1>
+        <div id="finalScore">得分: 0</div>
+        <button id="restartBtn">重新开始</button>
+      </div>
+      <div id="tip">WASD 移动 • 空格 跳跃 • Shift 冲刺 • 鼠标拖动视角</div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
